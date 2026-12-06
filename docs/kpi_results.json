@@ -1,0 +1,366 @@
+{
+  "kpis": {
+    "sessions": 12330,
+    "purchases": 1908,
+    "conversion": 15.474452554744525,
+    "bounce": 4.841849148418492,
+    "hi_sessions": 2730,
+    "hi_abandon": 43.663003663003664,
+    "intent_access": 22.14111922141119,
+    "new_sessions": 1694,
+    "new_conversion": 24.911452184179456
+  },
+  "funnel": [
+    {
+      "\u00c9tape": "Sessions",
+      "Sessions": 12330
+    },
+    {
+      "\u00c9tape": "Sessions engag\u00e9es (\u2265 2 pages)",
+      "Sessions": 11727
+    },
+    {
+      "\u00c9tape": "Intention forte (PageValues > 0)",
+      "Sessions": 2728
+    },
+    {
+      "\u00c9tape": "Achats (parmi intention forte)",
+      "Sessions": 1536
+    }
+  ],
+  "month": [
+    {
+      "Month": "Feb",
+      "sessions": 184,
+      "achats": 3,
+      "intention": 6,
+      "conversion": 1.6304347826086956,
+      "Mois": "F\u00e9vr."
+    },
+    {
+      "Month": "Mar",
+      "sessions": 1907,
+      "achats": 192,
+      "intention": 294,
+      "conversion": 10.068169900367069,
+      "Mois": "Mars"
+    },
+    {
+      "Month": "May",
+      "sessions": 3364,
+      "achats": 365,
+      "intention": 743,
+      "conversion": 10.850178359096315,
+      "Mois": "Mai"
+    },
+    {
+      "Month": "Jun",
+      "sessions": 288,
+      "achats": 29,
+      "intention": 54,
+      "conversion": 10.069444444444445,
+      "Mois": "Juin"
+    },
+    {
+      "Month": "Jul",
+      "sessions": 432,
+      "achats": 66,
+      "intention": 103,
+      "conversion": 15.277777777777779,
+      "Mois": "Juil."
+    },
+    {
+      "Month": "Aug",
+      "sessions": 433,
+      "achats": 76,
+      "intention": 113,
+      "conversion": 17.551963048498845,
+      "Mois": "Ao\u00fbt"
+    },
+    {
+      "Month": "Sep",
+      "sessions": 448,
+      "achats": 86,
+      "intention": 125,
+      "conversion": 19.196428571428573,
+      "Mois": "Sept."
+    },
+    {
+      "Month": "Oct",
+      "sessions": 549,
+      "achats": 115,
+      "intention": 172,
+      "conversion": 20.9471766848816,
+      "Mois": "Oct."
+    },
+    {
+      "Month": "Nov",
+      "sessions": 2998,
+      "achats": 760,
+      "intention": 781,
+      "conversion": 25.350233488992664,
+      "Mois": "Nov."
+    },
+    {
+      "Month": "Dec",
+      "sessions": 1727,
+      "achats": 216,
+      "intention": 339,
+      "conversion": 12.507237984944991,
+      "Mois": "D\u00e9c."
+    }
+  ],
+  "traffic": [
+    {
+      "TrafficSource": "Google Ads",
+      "sessions": 3913,
+      "achats": 847,
+      "bounce": 1.6100178890876566,
+      "nouveaux": 23.920265780730897,
+      "conversion": 21.645796064400717,
+      "abandon": 40.14466546112116
+    },
+    {
+      "TrafficSource": "Google Organic Search",
+      "sessions": 2451,
+      "achats": 262,
+      "bounce": 7.99673602611179,
+      "nouveaux": 1.5095879232966136,
+      "conversion": 10.689514483884128,
+      "abandon": 52.66524520255863
+    },
+    {
+      "TrafficSource": "Bing Organic Search",
+      "sessions": 2052,
+      "achats": 180,
+      "bounce": 7.69980506822612,
+      "nouveaux": 6.82261208576998,
+      "conversion": 8.771929824561402,
+      "abandon": 45.90747330960854
+    },
+    {
+      "TrafficSource": "Bing Ads",
+      "sessions": 1069,
+      "achats": 165,
+      "bounce": 2.8999064546304956,
+      "nouveaux": 9.260991580916745,
+      "conversion": 15.434985968194576,
+      "abandon": 47.2027972027972
+    },
+    {
+      "TrafficSource": "Affiliate Marketing",
+      "sessions": 738,
+      "achats": 43,
+      "bounce": 6.639566395663957,
+      "nouveaux": 0.8130081300813009,
+      "conversion": 5.826558265582656,
+      "abandon": 65.71428571428571
+    },
+    {
+      "TrafficSource": "Email Marketing",
+      "sessions": 450,
+      "achats": 90,
+      "bounce": 3.3333333333333335,
+      "nouveaux": 4.888888888888889,
+      "conversion": 20.0,
+      "abandon": 32.71028037383177
+    },
+    {
+      "TrafficSource": "Instagram",
+      "sessions": 444,
+      "achats": 53,
+      "bounce": 3.8288288288288284,
+      "nouveaux": 9.45945945945946,
+      "conversion": 11.936936936936938,
+      "abandon": 54.63917525773196
+    },
+    {
+      "TrafficSource": "TikTok",
+      "sessions": 343,
+      "achats": 95,
+      "bounce": 2.623906705539359,
+      "nouveaux": 51.02040816326531,
+      "conversion": 27.696793002915456,
+      "abandon": 20.481927710843372
+    },
+    {
+      "TrafficSource": "Facebook",
+      "sessions": 260,
+      "achats": 56,
+      "bounce": 4.230769230769231,
+      "nouveaux": 57.30769230769231,
+      "conversion": 21.53846153846154,
+      "abandon": 39.34426229508197
+    },
+    {
+      "TrafficSource": "Direct Traffic",
+      "sessions": 247,
+      "achats": 47,
+      "bounce": 4.8582995951417,
+      "nouveaux": 20.647773279352226,
+      "conversion": 19.02834008097166,
+      "abandon": 29.166666666666668
+    },
+    {
+      "TrafficSource": "Other Campaigns",
+      "sessions": 198,
+      "achats": 50,
+      "bounce": 9.090909090909092,
+      "nouveaux": 8.585858585858585,
+      "conversion": 25.252525252525253,
+      "abandon": 21.818181818181817
+    },
+    {
+      "TrafficSource": "Pinterest",
+      "sessions": 42,
+      "achats": 4,
+      "bounce": 14.285714285714285,
+      "nouveaux": 21.428571428571427,
+      "conversion": 9.523809523809524,
+      "abandon": 20.0
+    },
+    {
+      "TrafficSource": "YouTube",
+      "sessions": 40,
+      "achats": 12,
+      "bounce": 0.0,
+      "nouveaux": 12.5,
+      "conversion": 30.0,
+      "abandon": 40.0
+    },
+    {
+      "TrafficSource": "SMS Marketing",
+      "sessions": 38,
+      "achats": 0,
+      "bounce": 26.31578947368421,
+      "nouveaux": 5.263157894736842,
+      "conversion": 0.0,
+      "abandon": 100.0
+    },
+    {
+      "TrafficSource": "Shopping Comparison Sites",
+      "sessions": 17,
+      "achats": 1,
+      "bounce": 5.88235294117647,
+      "nouveaux": 5.88235294117647,
+      "conversion": 5.88235294117647,
+      "abandon": 50.0
+    },
+    {
+      "TrafficSource": "Display Advertising",
+      "sessions": 13,
+      "achats": 2,
+      "bounce": 0.0,
+      "nouveaux": 7.6923076923076925,
+      "conversion": 15.384615384615385,
+      "abandon": 50.0
+    },
+    {
+      "TrafficSource": "Snapchat",
+      "sessions": 10,
+      "achats": 0,
+      "bounce": 10.0,
+      "nouveaux": 10.0,
+      "conversion": 0.0,
+      "abandon": NaN
+    },
+    {
+      "TrafficSource": "LinkedIn",
+      "sessions": 3,
+      "achats": 1,
+      "bounce": 0.0,
+      "nouveaux": 33.33333333333333,
+      "conversion": 33.33333333333333,
+      "abandon": NaN
+    },
+    {
+      "TrafficSource": "Referral Websites",
+      "sessions": 1,
+      "achats": 0,
+      "bounce": 0.0,
+      "nouveaux": 0.0,
+      "conversion": 0.0,
+      "abandon": NaN
+    },
+    {
+      "TrafficSource": "X (Twitter)",
+      "sessions": 1,
+      "achats": 0,
+      "bounce": 0.0,
+      "nouveaux": 0.0,
+      "conversion": 0.0,
+      "abandon": NaN
+    }
+  ],
+  "engagement": [
+    {
+      "Tranche": "0 \u00e0 5 pages",
+      "sessions": 2369,
+      "achats": 102,
+      "conversion": 4.305614183199662
+    },
+    {
+      "Tranche": "6 \u00e0 15 pages",
+      "sessions": 3235,
+      "achats": 389,
+      "conversion": 12.024729520865533
+    },
+    {
+      "Tranche": "16 \u00e0 40 pages",
+      "sessions": 3889,
+      "achats": 733,
+      "conversion": 18.84803291334533
+    },
+    {
+      "Tranche": "plus de 40 pages",
+      "sessions": 2837,
+      "achats": 684,
+      "conversion": 24.109975326048644
+    }
+  ],
+  "visitor_abandon": {
+    "Autre": 12.5,
+    "Nouveau visiteur": 13.648293963254593,
+    "Visiteur r\u00e9current": 48.77839691384484
+  },
+  "visitor": [
+    {
+      "VisitorType_FR": "Autre",
+      "sessions": 85,
+      "achats": 16,
+      "conversion": 18.823529411764707
+    },
+    {
+      "VisitorType_FR": "Nouveau visiteur",
+      "sessions": 1694,
+      "achats": 422,
+      "conversion": 24.911452184179456
+    },
+    {
+      "VisitorType_FR": "Visiteur r\u00e9current",
+      "sessions": 10551,
+      "achats": 1470,
+      "conversion": 13.93232868922377
+    }
+  ],
+  "extra": {
+    "purchases_no_pv": 370,
+    "conv_pv0": 3.854166666666667,
+    "conv_hi": 56.336996336996336,
+    "hi_abandon_n": 1192,
+    "bounce_n": 597,
+    "conv_bounce": 1.340033500837521,
+    "conv_weekend": 17.398884239888424,
+    "conv_week": 14.89114352145424,
+    "conv_special": 6.155075939248602,
+    "conv_nospecial": 16.526762343171768,
+    "n_special": 1251,
+    "conv_dedup": 15.632937320770177,
+    "bounce_dedup": 3.9246210569438755,
+    "bounce_rates_mean": 2.2191380470721818,
+    "median_dur_buy": 1252.075,
+    "median_dur_nobuy": 588.16666665,
+    "median_pp_buy": 29.0,
+    "median_pp_nobuy": 16.0
+  }
+}

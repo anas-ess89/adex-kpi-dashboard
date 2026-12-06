@@ -1,0 +1,13 @@
+{
+  "rows_raw": 12330,
+  "cols_raw": 18,
+  "missing_total": 0,
+  "duplicates_flagged": 125,
+  "duplicates_single_page_zero_duration": 118,
+  "outliers_ProductRelated": 413,
+  "outliers_ProductRelated_Duration": 402,
+  "flag_zero_pages": 6,
+  "flag_exit_lt_bounce": 175,
+  "rows_clean": 12330,
+  "cols_clean": 33
+}
