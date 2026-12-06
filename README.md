@@ -7,7 +7,7 @@ Dashboard interactif Streamlit + rapport + présentation, sur le dataset UCI *On
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Ouvrir http://localhost:8501. Python 3.10+ recommandé.
+Ouvrir https://adex-data-anas.streamlit.app/. Python 3.10+ recommandé.
 
 ## Contenu
 | Fichier / dossier | Rôle |
